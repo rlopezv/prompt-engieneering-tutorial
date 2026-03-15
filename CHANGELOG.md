@@ -9,6 +9,11 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 - Initial repository structure
+- README with full learning path overview
+- CONTRIBUTING guide
+- REFERENCES bibliography skeleton
+- AUTHORING system (PROMPT.md, CHECKPOINT.md, HOW-TO-USE.md)
+- Guide folder structure with level placeholders
 
 ---
 

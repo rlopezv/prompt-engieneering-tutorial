@@ -37,6 +37,35 @@ has been superseded, open an issue with:
 
 ---
 
+## Content standards
+
+All contributions must follow the conventions established in the
+authoring system (`/AUTHORING/`):
+
+- Every level follows the section structure defined in `PROMPT.md`
+- Terminology must be consistent with definitions in each level's
+  Key terms section
+- Learning objectives must use Bloom's Taxonomy verbs appropriate
+  for the level's phase
+- External resources must be consistent with the frameworks in
+  `REFERENCES.md`
+
+---
+
+## What this guide is not
+
+This guide does not cover:
+
+- Model fine-tuning or training
+- LLM infrastructure or deployment
+- Specific API implementations beyond what is needed to understand
+  prompting concepts
+
+Suggestions outside this scope will not be incorporated but may be
+noted for a future companion guide.
+
+---
+
 ## Code of conduct
 
 Contributions should be constructive, precise and respectful of
